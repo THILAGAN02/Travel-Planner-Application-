@@ -1,0 +1,13 @@
+@echo off
+echo Starting Travel Planner 2.0 Backend...
+echo.
+cd backend
+echo Installing dependencies...
+call npm install
+echo.
+echo Seeding database with sample data...
+call npm run seed
+echo.
+echo Starting backend server...
+call npm run dev
+pause
